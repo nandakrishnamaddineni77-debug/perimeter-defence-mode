@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "perimeter-defence-mode"
+version = "0.1.0"
+description = "Adaptive Smart Perimeter Defence Mode with multi-modal sensor fusion, hysteresis state machine, and tamper-evident audit ledger."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+perimeter-defence = "perimeter_defence.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
